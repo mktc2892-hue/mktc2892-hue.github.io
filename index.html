@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sosyalitepro – Mobil Oyunlar</title>
+<meta name="description" content="Sudoku Usta ve TETİVO mobil oyunlarının resmi sayfası.">
+<style>
+  :root { --bg:#f6f7fb; --card:#ffffff; --text:#1d2230; --muted:#5d6475; --accent:#2f6fed; --line:#e3e6ee; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#10131a; --card:#191d27; --text:#eef1f7; --muted:#a3abbd; --accent:#6c9bff; --line:#2a3040; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; line-height:1.55; }
+  main { max-width:760px; margin:0 auto; padding:56px 16px 40px; }
+  h1 { font-size:2rem; margin:0 0 6px; letter-spacing:-0.02em; }
+  .lead { color:var(--muted); margin:0 0 36px; }
+  .grid { display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px; }
+  .card h2 { margin:0 0 6px; font-size:1.25rem; }
+  .card p { margin:0; color:var(--muted); }
+  .tag { display:inline-block; font-size:.75rem; font-weight:600; color:var(--accent); border:1px solid var(--accent); border-radius:999px; padding:1px 10px; margin-bottom:10px; }
+  .links { margin-top:36px; display:flex; flex-wrap:wrap; gap:12px 24px; }
+  a { color:var(--accent); text-decoration:none; font-weight:600; }
+  a:hover { text-decoration:underline; }
+  footer { margin-top:48px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:.85rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>sosyalitepro</h1>
+  <p class="lead">Herkes için sade ve eğlenceli mobil oyunlar.</p>
+
+  <div class="grid">
+    <div class="card">
+      <span class="tag">Bulmaca</span>
+      <h2>Sudoku Usta</h2>
+      <p>Kolaydan uzmana zorluk seviyeleriyle klasik sudoku keyfi.</p>
+    </div>
+    <div class="card">
+      <span class="tag">Oyun</span>
+      <h2>TETİVO</h2>
+      <p>Hızlı, renkli ve bağımlılık yapan bir Android oyunu.</p>
+    </div>
+  </div>
+
+  <div class="links">
+    <a href="https://sites.google.com/view/sudokuusta/ana-sayfa">Gizlilik politikası</a>
+    <a href="mailto:mktc2892@gmail.com">İletişim</a>
+  </div>
+
+  <footer>© 2026 sosyalitepro. Oyunlar Google Play'de yayınlanmaktadır.</footer>
+</main>
+</body>
+</html>
